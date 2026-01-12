@@ -1,0 +1,30 @@
+.profile-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #72cd4f;
+}
+
+.profile-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #dee2e6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  color: #6c757d;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+  background-color: #72cd4f;
+  color: #fff;
+  border-color: #72cd4f;
+}
