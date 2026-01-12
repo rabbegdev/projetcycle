@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="{% static 'assets/css/animate.css' %}"/>
     <link rel="stylesheet" href="{% static 'assets/css/lindy-uikit.css' %}"/>
 	<link rel="stylesheet" href="{% static 'assets/css/style.css' %}"/>
+	<link rel="stylesheet" href="{% static 'assets/style.css' %}"/>
 </head>
 <body class="bg-light">
 <!-- ========================= preloader start ========================= -->
@@ -72,7 +73,7 @@
                         <a class="page-scroll" href="{% url 'team' %}">team</a>
                       </li>
                       <li class="nav-item">
-                        <a class="page-scroll" href="l{% url 'login' %}">Se Connecter</a>
+                        <a class="page-scroll" href="{% url 'login' %}">Se Connecter</a>
                       </li>
                     </ul>
                   </div>
@@ -104,7 +105,7 @@
 
 					<!-- Left -->
 					<div class="d-flex align-items-center">
-							<img src="{% static 'image/image1.jpg' %}" alt="Profile" class="rounded-circle profile-img">
+							<img src="{% static 'assets/img/image1.jpg' %}" alt="Profile" class="rounded-circle profile-img">
 						<div class="ms-3">
 							<h5 class="mb-1 fw-semibold">Kiros</h5>
 						</div>
@@ -128,7 +129,7 @@
 
 					<!-- Left -->
 					<div class="d-flex align-items-center">
-							<img src="{% static 'image/image1.jpg' %}" alt="Profile" class="rounded-circle profile-img">
+							<img src="{% static 'assets/img/image1.jpg' %}" alt="Profile" class="rounded-circle profile-img">
 						<div class="ms-3">
 							<h5 class="mb-1 fw-semibold">Rabbeg Roua</h5>
 						</div>
@@ -152,7 +153,7 @@
 
 					<!-- Left -->
 					<div class="d-flex align-items-center">
-							<img src="{% static 'image/image1.jpg' %}" alt="Profile" class="rounded-circle profile-img">
+							<img src="{% static 'assets/img/image1.jpg' %}" alt="Profile" class="rounded-circle profile-img">
 						<div class="ms-3">
 							<h5 class="mb-1 fw-semibold">Farial</h5>
 						</div>
@@ -176,7 +177,7 @@
 
 					<!-- Left -->
 					<div class="d-flex align-items-center">
-							<img src="{% static 'assets/image/greta.jpg' %}" alt="Profile" class="rounded-circle profile-img">
+							<img src="{% static 'assets/img/greta.png' %}" alt="Profile" class="rounded-circle profile-img">
 						<div class="ms-3">
 							<h5 class="mb-1 fw-semibold">greta</h5>
 						</div>
@@ -199,11 +200,8 @@
 	</div>
 	
 		<script src="{% static 'assets/js/bootstrap.bundle.min.js' %}"></script>
-
- <script src="{% static 'assets/js/bootstrap-5.0.0-beta1.min.js' %}"></script>
-    <script src="{% static 'assets/js/tiny-slider.js' %}"></script>
-    <script src="{% static 'assets/js/wow.min.js' %}"></script>
-    <script src="{% static 'assets/js/main.js' %}"></script>
-
+<script src="{% static 'assets/js/tiny-slider.js' %}"></script>
+<script src="{% static 'assets/js/wow.min.js' %}"></script>
+<script src="{% static 'assets/js/main.js' %}"></script>
 </body>
 </html>
