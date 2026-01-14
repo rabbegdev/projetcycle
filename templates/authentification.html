@@ -110,17 +110,18 @@
         <div class="row">
           <div class="col-lg-6">
             <div class="contact-form-wrapper">
-              <form action="" method="">
+              <form action="{% url 'inscription_user' %}" method="Post">
+                {% csrf_token %}
                 <div class="row">
-					<div class="col-md-10">
+					        <div class="col-md-10">
                     <div class="single-input">
-                      <input type="texte" id="email" name="email" class="form-input" placeholder="Entrer votre nom">
+                      <input type="text" id="nom" name="nom" class="form-input" placeholder="Entrer votre nom">
                       
                     </div>
                   </div>
-				  <div class="col-md-10">
+				          <div class="col-md-10">
                     <div class="single-input">
-                      <input type="texte" id="email" name="email" class="form-input" placeholder="Entrer votre prenom">
+                      <input type="text" id="prenom" name="prenom" class="form-input" placeholder="Entrer votre prenom">
                       
                     </div>
                   </div>
@@ -133,7 +134,7 @@
                 
                  <div class="col-md-10">
                     <div class="single-input">
-                      <input type="password" name="your_pass" id="your_pass" placeholder="Password"/>
+                      <input type="password" name="password" id="your_pass" placeholder="Password"/>
                       <i class="lni lni-text-format"></i>
                     </div>
                   </div>
@@ -146,11 +147,19 @@
 					</p>
                   <div class="col-md-12">
                     <div class="form-button">
-                      <button type="submit" class="button"> <i class="lni lni-telegram-original"></i>Inscription</button>
+                      <button type="submit" class="button"> <i class="lni lni-telegram-original"></i>S'inscrire</button>
                     </div>
                   </div>
                 </div>
               </form>
+              <!-- Affichage des messages -->
+{% if messages %}
+    {% for message in messages %}
+        <div class="alert alert-{{ message.tags }}">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
             </div>
 
           </div>
