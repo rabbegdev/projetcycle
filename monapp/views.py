@@ -1,27 +1,3 @@
-"""from django.shortcuts import render, redirect
-from django.contrib.auth.models import User  # modèle User de Django
-from django.contrib import messages  # pour afficher les erreurs/messages
-def inscription_user(request):
-    if request.method == 'POST':
-        username = request.POST.get('nom')
-        firstname = request.POST.get('prenom')
-        email = request.POST.get('email')
-        password = request.POST.get('password')
-        username = f"{nom}_{prenom}".lower()
-
-        # Vérifier si le username existe déjà
-        if User.objects.filter(username=username).exists():
-            messages.error(request, "Ce nom d'utilisateur existe déjà !")
-            return redirect('inscription_user')
-
-        # Créer l'utilisateur
-        user = User.objects.create_user(username=username, email=email, password=password)
-        user.save()
-
-        messages.success(request, "Utilisateur créé avec succès !")
-        return redirect('login')  # ou vers une page de connexion
-
-    return render(request, 'authentification.html')  # ton template"""
 from django.shortcuts import render, redirect
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.models import User
@@ -100,7 +76,8 @@ def login_user(request):
     return render(request, 'login.html')
 
 # Vue pour la page d'accueil protégée
-@login_required(login_url='login')  # redirige vers login si pas connecté
+
+#@login_required(login_url='login')  # redirige vers login si pas connecté
 def statistique(request):
     return render(request, 'statistique.html')
 
