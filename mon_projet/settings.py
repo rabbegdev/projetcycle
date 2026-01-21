@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'mon_projet',
     'monapp',
+    'rest_framework', 
 ]
 
 MIDDLEWARE = [
@@ -122,4 +123,3 @@ STATIC_URL = '/static/'
 STATICFILES_DIRS = [
     BASE_DIR / "static"
 ]
-

@@ -32,7 +32,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('monapp.urls')),  # inclure les URLs de ton app
     path('admin/', admin.site.urls),
-    path('', include('monapp.urls')), # Remplace par le nom de ton app   
+    path('api/', include('monapp.urls')), # Remplace par le nom de ton app  
 ]
 
 

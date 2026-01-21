@@ -3,7 +3,12 @@ from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.models import User
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required 
-
+from django.http import JsonResponse
+from rest_framework.views import APIView
+from rest_framework.response import Response
+from rest_framework import status
+from .models import Datavelo
+from .serializers import DataveloSerializer
 def inscription_user(request):
     if request.method == 'POST':
         nom = request.POST.get('nom')
@@ -87,3 +92,18 @@ def logout_user(request):
     return redirect('login')
 
 # Create your views here.
+
+
+class DataveloListAPIView(APIView):
+
+    def get(self, request):
+        datavelo = Datavelo.objects.all()
+        serializer = DataveloSerializer(datavelo, many=True)
+        return Response(serializer.data)
+
+    def post(self, request):
+        serializer = DataveloSerializer(data=request.data)
+        if serializer.is_valid():
+            serializer.save()
+            return Response(serializer.data, status=status.HTTP_201_CREATED)
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
